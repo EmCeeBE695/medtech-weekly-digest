@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>This Week in Medical Devices — 2026-12-03</title>
+<style>
+  :root {
+    --teal: #0d9488; --teal-dark: #0f766e; --teal-faint: #f0fdfa;
+    --purple: #7c3aed; --purple-faint: #f5f3ff;
+    --blue: #2563eb; --blue-faint: #eff6ff;
+    --amber: #d97706; --amber-faint: #fffbeb;
+    --red: #dc2626; --red-faint: #fef2f2;
+    --slate: #0f172a; --slate-700: #334155; --slate-500: #64748b;
+    --slate-300: #cbd5e1; --slate-100: #f1f5f9; --slate-50: #f8fafc; --white: #fff;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background: var(--slate-100); color: var(--slate); margin:0; line-height: 1.65; font-size: 17px; }
+  header { background: var(--slate); color: #fff; padding: 16px 32px; display: flex; align-items: center; gap: 16px; }
+  .logo-wrap { display: flex; align-items: center; gap: 12px; }
+  .header-text .course { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--slate-300); }
+  .header-text .suite { font-size: 1.22rem; font-weight: 800; color: #fff; }
+  .header-spacer { flex: 1; }
+  .header-badge { font-size: .8rem; font-weight: 700; padding: 4px 12px; background: var(--teal); color: #fff; border-radius: 999px; letter-spacing: .06em; text-transform: uppercase; }
+
+  .hero { background: linear-gradient(135deg, var(--slate) 0%, #1e3a5f 100%); color: #fff; padding: 56px 32px 48px; text-align: center; position: relative; overflow: hidden; }
+  .hero::before { content:''; position:absolute; inset:0; background: radial-gradient(ellipse at 30% 50%, rgba(13,148,136,.18) 0%, transparent 60%), radial-gradient(ellipse at 70% 50%, rgba(13,148,136,.12) 0%, transparent 60%); }
+  .hero-inner { position: relative; max-width: 680px; margin: 0 auto; }
+  .hero-eyebrow { font-size: .82rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #99f6e4; margin-bottom: 14px; }
+  .hero h1 { font-size: 2.3rem; font-weight: 900; line-height: 1.15; margin: 0 0 16px; color: #fff; }
+  .hero p { font-size: 1.05rem; color: rgba(255,255,255,.78); max-width: 560px; margin: 0 auto 28px; }
+  .hero-tags { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+  .hero-tag { font-size: .85rem; font-weight: 600; padding: 5px 14px; border-radius: 999px; letter-spacing: .02em; border: 1px solid rgba(255,255,255,.25); }
+
+  .main { max-width: 900px; margin: 0 auto; padding: 40px 24px 60px; }
+  .section-label { font-size: .82rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--slate-500); margin: 40px 0 16px; display: flex; align-items: center; gap: 10px; }
+  .section-label::after { content:''; flex:1; height:1px; background: var(--slate-300); }
+  .section-label:first-of-type { margin-top: 0; }
+
+  .class-connect { background: linear-gradient(135deg, var(--slate) 0%, #0f3d38 100%); color:#fff; border-radius: 14px; padding: 28px 28px 24px; margin-bottom: 8px; }
+  .class-connect-eyebrow { font-size:.8rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#5eead4; margin-bottom:10px; }
+  .class-connect h2 { margin:0 0 10px; font-size:1.45rem; font-weight:800; color:#fff; }
+  .class-connect-blurb { font-size:1.02rem; color:rgba(255,255,255,.82); margin:0 0 18px; max-width:640px; }
+  .class-connect-item { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.14); border-radius:10px; padding:14px 16px; margin-bottom:10px; }
+  .class-connect-item:last-child { margin-bottom:0; }
+  .class-connect-item p { margin:0; font-size:1rem; color:rgba(255,255,255,.9); }
+  .class-connect-item a { color:#5eead4; font-weight:700; text-decoration:none; }
+  .class-connect-item a:hover { text-decoration:underline; }
+  .class-connect-note { font-size:.85rem; color:rgba(255,255,255,.55); margin-top:14px; }
+
+  .glance-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .glance-card { background: var(--white); border: 1px solid var(--slate-300); border-radius: 12px; padding: 16px 18px; border-top: 3px solid var(--cat-color, var(--teal)); }
+  .glance-cat { font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--cat-color, var(--teal)); margin-bottom: 8px; }
+  .glance-card ul { margin: 0; padding-left: 18px; font-size: .97rem; color: var(--slate-700); }
+  .glance-card li { margin-bottom: 6px; }
+  .glance-card a { color: var(--slate-700); text-decoration: none; }
+  .glance-card a:hover { color: var(--cat-color, var(--teal)); text-decoration: underline; }
+
+  .dev-card { background: var(--white); border: 1px solid var(--slate-300); border-radius: 12px; padding: 22px 24px; margin-bottom: 18px; border-top: 3px solid var(--cat-color, var(--teal)); scroll-margin-top: 20px; }
+  .dev-card h3 { margin: 0 0 8px; font-size: 1.28rem; font-weight: 800; }
+  .cat-pill { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .03em; padding: 3px 10px; border-radius: 999px; margin-bottom: 12px; background: var(--cat-faint, var(--teal-faint)); color: var(--cat-color, var(--teal)); }
+  .dev-card p { font-size: 1.02rem; color: var(--slate-700); margin: 0 0 10px; }
+  .dev-card p:last-child { margin-bottom: 0; }
+  .dev-card p strong { color: var(--slate); }
+  .class-connect-tag { display:inline-block; font-size:.76rem; font-weight:700; letter-spacing:.03em; padding:3px 10px; border-radius:999px; margin-left:8px; background:var(--teal-faint); color:var(--teal-dark); vertical-align:middle; }
+
+  .cat-newproducts { --cat-color: var(--teal); --cat-faint: var(--teal-faint); }
+  .cat-clinical     { --cat-color: var(--purple); --cat-faint: var(--purple-faint); }
+  .cat-tech         { --cat-color: var(--blue); --cat-faint: var(--blue-faint); }
+  .cat-regulatory   { --cat-color: var(--amber); --cat-faint: var(--amber-faint); }
+  .cat-market       { --cat-color: var(--red); --cat-faint: var(--red-faint); }
+
+  .trends { background: var(--white); border: 1px solid var(--slate-300); border-radius: 10px; padding: 22px 24px; display: flex; gap: 14px; }
+  .trends-icon { font-size: 1.3rem; flex-shrink: 0; }
+  .trends p { font-size: 1.02rem; color: var(--slate-700); margin: 0 0 12px; }
+  .trends p:last-child { margin-bottom: 0; }
+
+  footer { text-align: center; padding: 24px; font-size: .9rem; color: var(--slate-500); border-top: 1px solid var(--slate-300); background: var(--white); margin-top: 20px; }
+  footer .archive-links a { color: var(--teal); text-decoration: none; margin: 0 4px; }
+  footer .archive-links a:hover { text-decoration: underline; }
+
+  @media (max-width: 600px) { .hero h1 { font-size: 1.7rem; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo-wrap">
+    <svg viewBox="0 0 36 36" width="36" height="36" fill="none" aria-label="logo">
+      <rect width="36" height="36" rx="8" fill="#0d9488"/>
+      <path d="M5 18h5l3-7 5 14 4-10 3 3h6" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="header-text">
+      <div class="course">Weekly Briefing</div>
+      <div class="suite">Medical Device Intelligence</div>
+    </div>
+  </div>
+  <div class="header-spacer"></div>
+  <span class="header-badge">Week of Dec 3, 2026</span>
+</header>
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Medical Device &amp; Health Tech</div>
+    <h1>This Week in Medical Devices</h1>
+    <p>The most significant device developments from the past 7 days — new approvals, clinical results, tech launches, regulatory moves, and market news, with the practical 'why it matters' for each.</p>
+    <div class="hero-tags">
+      <span class="hero-tag">3 New Products/Approvals</span>
+      <span class="hero-tag">2 Tech Innovations</span>
+      <span class="hero-tag">1 Clinical Advance</span>
+      <span class="hero-tag">2 Regulatory Updates</span>
+      <span class="hero-tag">1 Market Development</span>
+    </div>
+  </div>
+</div>
+
+<div class="main">
+
+  <div class="class-connect">
+    <div class="class-connect-eyebrow">BE695 Class Connection · Dec 2, 2026</div>
+    <h2>User Needs to Design Inputs and Product Design Specifications</h2>
+    <p class="class-connect-blurb">The Dec 2 class covered product design specs and winter break planning: carrying user (clinical) needs into design inputs and then into specifications you can trace and test. Here is what that chain looks like in this week’s news.</p>
+    <div class="class-connect-item">
+      <p><a href="#norbert-contactless-pulse">Norbert’s no-touch pulse monitor</a> — Good example of a testable spec: accuracy against ECG had a numeric acceptance limit (3.0 bpm) and was checked within each skin-tone group, with a result of 1.21 bpm overall.</p>
+    </div>
+    <div class="class-connect-item">
+      <p><a href="#medtronic-spyral-wrist">Medtronic’s wrist-access catheter</a> — Good example of a changed need flowing into design outputs: reaching the kidney arteries from the wrist is a longer route, and the new catheter specifies a 156 cm length and a nitinol proximal shaft.</p>
+    </div>
+    <div class="class-connect-item">
+      <p><a href="#medline-bed-class-i">Medline bed recall</a> — Cautionary example for writing design inputs: extension cords, overloading, wet pendants, add-on accessories and a user lying on the pendant are the real-world conditions that requirements and verification need to confront. The public notices don’t say where Medline’s design process fell short.</p>
+    </div>
+  </div>
+
+  <div class="section-label">This Week at a Glance</div>
+  <div class="glance-grid">
+    <div class="glance-card cat-newproducts">
+      <div class="glance-cat">New Products/Approvals</div>
+      <ul>
+        <li><a href="#abbott-amulet-360">Abbott wins FDA approval for Amulet 360 occluder</a></li>
+        <li><a href="#medtronic-spyral-wrist">Medtronic adds wrist access for renal denervation</a></li>
+        <li><a href="#bsci-seismiq-coronary-ivl">Boston Scientific enters coronary lithotripsy</a></li>
+      </ul>
+    </div>
+    <div class="glance-card cat-tech">
+      <div class="glance-cat">Tech Innovations</div>
+      <ul>
+        <li><a href="#ge-rsna-2026">GE HealthCare shows 40+ imaging products at RSNA</a></li>
+        <li><a href="#norbert-contactless-pulse">Contactless pulse sensor gets first FDA clearance</a></li>
+      </ul>
+    </div>
+    <div class="glance-card cat-clinical">
+      <div class="glance-cat">Clinical Advances</div>
+      <ul>
+        <li><a href="#rsna-breast-ai-reading">RSNA: AI could clear half of normal mammograms</a></li>
+      </ul>
+    </div>
+    <div class="glance-card cat-regulatory">
+      <div class="glance-cat">Regulatory Updates</div>
+      <ul>
+        <li><a href="#medline-bed-class-i">Medline bed recall is now Class I; deaths rise</a></li>
+        <li><a href="#merit-surfacer-recall">Merit pulls Surfacer catheter system over tip separation</a></li>
+      </ul>
+    </div>
+    <div class="glance-card cat-market">
+      <div class="glance-cat">Market Developments</div>
+      <ul>
+        <li><a href="#vdyne-167m">VDyne raises $167M to take on Edwards in tricuspid</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-label">New Products/Approvals</div>
+  <div id="abbott-amulet-360" class="dev-card cat-newproducts">
+    <h3>Abbott Wins FDA Approval for Amulet 360, Its Next-Generation Left Atrial Appendage Occluder</h3>
+    <div class="cat-pill">New Products/Approvals</div>
+    <p><strong>Core Development:</strong> Abbott announced on Dec 1 that FDA approved Amulet 360, an implant that seals the left atrial appendage to lower stroke risk in people with nonvalvular atrial fibrillation. It updates the Amplatzer Amulet with a dual-seal design, a more adaptable lobe and two rows of anchors.</p>
+    <p><strong>Context &amp; Impact:</strong> This is an option for AFib patients looking for an alternative to long-term blood thinners, in a market led by Boston Scientific’s Watchman. The timing helps Abbott: MD+DI notes that Boston Scientific has cut guidance on weak Watchman sales and J&amp;J sold off its Laminar program. Abbott expects first U.S. procedures in the coming weeks.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> In the VERITAS study (more than 450 patients), Abbott reports complete closure in 96.3% at one year, 98% free of ischemic stroke and other clot complications, and cardiovascular mortality under 2%. These are first-year results from an ongoing company study. The device received a CE Mark earlier in 2026.</p>
+  </div>
+  <div id="medtronic-spyral-wrist" class="dev-card cat-newproducts">
+    <h3>FDA Approves Wrist-Artery Access for Medtronic’s Renal Denervation Procedure</h3>
+    <div class="cat-pill">New Products/Approvals</div> <span class="class-connect-tag">Class connection</span>
+    <p><strong>Core Development:</strong> Medtronic announced on Nov 30 that FDA approved radial (wrist) artery access for its Symplicity blood pressure procedure, using a new Spyral+ catheter. Renal denervation quiets overactive nerves around the kidney arteries in people with uncontrolled hypertension.</p>
+    <p><strong>Context &amp; Impact:</strong> Wrist access is familiar to many interventional cardiologists and is generally linked to fewer access-site bleeding problems than going through the groin. Along with Medicare coverage (since late 2025) and a new Category I CPT code approved in October, it removes another barrier to adoption.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> Spyral+ is 156 cm long with a nitinol proximal shaft. Medtronic cites an 18-point drop in office systolic pressure at six months in its SPYRAL AFFIRM post-approval study; that figure isn’t a head-to-head comparison of wrist and groin access. The original system was approved in November 2023.</p>
+  </div>
+  <div id="bsci-seismiq-coronary-ivl" class="dev-card cat-newproducts">
+    <h3>Boston Scientific Wins FDA Approval for SEISMIQ 4CE Coronary Intravascular Lithotripsy</h3>
+    <div class="cat-pill">New Products/Approvals</div>
+    <p><strong>Core Development:</strong> On Dec 2, Boston Scientific announced FDA approval of the SEISMIQ 4CE catheter, which uses pressure waves to crack heavy calcium in coronary arteries so a stent can expand properly.</p>
+    <p><strong>Context &amp; Impact:</strong> Coronary lithotripsy has been a fast-growing category that Johnson &amp; Johnson’s Shockwave built. A second major player gives cath labs a choice and likely brings price competition. Because it runs on the same console as Boston’s peripheral SEISMIQ system, hospitals that already have that console have an easier on-ramp. U.S. launch is expected in early 2027.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> In the FRACTURE IDE study, 93.3% of patients were free of major adverse cardiac events at 30 days (goal 86.2%) and procedural success was 93.7% (goal 85.8%). Both endpoints were measured against preset performance goals, not a randomized comparator.</p>
+  </div>
+
+  <div class="section-label">Tech Innovations</div>
+  <div id="ge-rsna-2026" class="dev-card cat-tech">
+    <h3>At RSNA, GE HealthCare Pushes Photon-Counting CT and On-Device AI</h3>
+    <div class="cat-pill">Tech Innovations</div>
+    <p><strong>Core Development:</strong> At the radiology meeting in Chicago (release Nov 29), GE HealthCare showed more than 40 products, including its Photonova Spectra photon-counting CT (cleared earlier this year), new CT, PET/CT and MRI systems, and AI that detects feeding tubes on X-rays right on the imaging device.</p>
+    <p><strong>Context &amp; Impact:</strong> Photon-counting CT promises sharper images plus material information from a single scan, and it is becoming a key battleground among big imaging vendors. The on-device AI is the more everyday story: software built into the scanner can flag a problem without a separate system or extra step.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> Status varies by product. Photonova Spectra and the SIGNA Bolt 3T MRI are listed as 510(k) cleared, while the Omni 128 cm PET/CT, StarGuide GX SPECT/CT and Revolution Altitude CT are 510(k) pending. The release doesn’t give regulatory status or validation data for the feeding-tube feature. Cost and proof of better patient outcomes are the open questions.</p>
+  </div>
+  <div id="norbert-contactless-pulse" class="dev-card cat-tech">
+    <h3>Norbert Health Clears a Camera-Based, No-Touch Pulse Rate Monitor</h3>
+    <div class="cat-pill">Tech Innovations</div> <span class="class-connect-tag">Class connection</span>
+    <p><strong>Core Development:</strong> Norbert Health announced on Dec 1 its first FDA clearance, for a device that measures pulse rate from a distance using a visible-light camera, a thermal camera and software.</p>
+    <p><strong>Context &amp; Impact:</strong> Vital signs without cuffs or clips could save nursing time and help with patients who don’t tolerate sensors. The company sees it as the sensing core of a healthcare robot. For now it does one thing, pulse rate, in supervised settings.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> 510(k) cleared (K261172) as a prescription adjunct monitor for adults in hospitals and similar settings. In a two-site study of 83 adults against ECG, error (root-mean-square difference) was 1.21 beats per minute, within the 3.0 target in every skin-tone group. The study is small. The robot itself isn’t cleared, and breathing rate and oxygen saturation are still planned.</p>
+  </div>
+
+  <div class="section-label">Clinical Advances</div>
+  <div id="rsna-breast-ai-reading" class="dev-card cat-clinical">
+    <h3>RSNA Studies Test How Far AI Can Take Over Mammogram Triage</h3>
+    <div class="cat-pill">Clinical Advances</div>
+    <p><strong>Core Development:</strong> A Cambridge study highlighted at RSNA (announced by AI vendor Lunit on Nov 30) simulated autonomous reading in 51,399 women: the best algorithm could mark 52.1% of mammograms as negative while still catching 98.8% of screen-detected cancers. Separately, Hologic-supported research on 7,500 exams found the top 20% by AI score held 62% of cancers.</p>
+    <p><strong>Context &amp; Impact:</strong> Radiologist time is the bottleneck in screening. AI that safely sets aside clearly normal exams, or moves suspicious ones to the front of the line, could ease it. The tradeoff is plain: 98.8% means a small share of screen-detected cancers would have been missed by an AI-only negative call.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> Both analyses look backward at old exams, and both come through company releases. Lunit says autonomous mammography reading is investigational and not FDA cleared. Prospective evidence is what’s needed; the large UK EDITH trial, co-led by Cambridge, is one effort to watch.</p>
+  </div>
+
+  <div class="section-label">Regulatory Updates</div>
+  <div id="medline-bed-class-i" class="dev-card cat-regulatory">
+    <h3>FDA Classifies Medline’s Bed Recall as Class I as Reported Deaths Rise to Seven</h3>
+    <div class="cat-pill">Regulatory Updates</div> <span class="class-connect-tag">Class connection</span>
+    <p><strong>Core Development:</strong> On Dec 1, FDA classified Medline’s removal or correction of all its brand-name beds and accessories as Class I, the most serious level. Medline reports seven deaths and 35 serious injuries as of Nov 8 (the FDA notice still shows the earlier count of two and 16). This updates the early alert covered in our Nov 5 edition.</p>
+    <p><strong>Context &amp; Impact:</strong> These are homecare, bariatric and long-term care beds, so many users are frail people far from a biomedical engineering department. Medline is leaving the market for these beds, and families and facilities may keep using them while they wait for repair, replacement or refund.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> Two hazards: fire from overheating electrical parts (for example with overloading, jammed motors, damaged or wet pendants, or extension cords) and entrapment or asphyxiation (for example with accessories, loose rails or lying on the pendant). Interim steps include unplugging beds except when repositioning. Repair or refund may be limited to purchases in the last five years.</p>
+  </div>
+  <div id="merit-surfacer-recall" class="dev-card cat-regulatory">
+    <h3>Merit Medical Removes Its Surfacer Venous Access System in a Most-Serious-Type Recall</h3>
+    <div class="cat-pill">Regulatory Updates</div>
+    <p><strong>Core Development:</strong> FDA posted a recall on Dec 2 for Merit’s Surfacer Inside-Out Access Catheter System, used to regain central venous access when veins are blocked. The radiopaque tip of a sheath introducer can separate.</p>
+    <p><strong>Context &amp; Impact:</strong> A loose tip can become a foreign body in a blood vessel, leading to clots, pulmonary embolism or damage during retrieval. It was a niche tool for patients with few access options, and Merit is discontinuing it with no replacement.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> FDA calls this the most serious type of recall. Merit reported two serious injuries and no deaths as of Nov 24. A Nov 25 notice replaces October instructions: stop using all kits, including components previously allowed, quarantine and return them.</p>
+  </div>
+
+  <div class="section-label">Market Developments</div>
+  <div id="vdyne-167m" class="dev-card cat-market">
+    <h3>VDyne Raises $167 Million for a Head-to-Head Tricuspid Valve Trial Against Edwards</h3>
+    <div class="cat-pill">Market Developments</div>
+    <p><strong>Core Development:</strong> VDyne announced a $167 million round on Dec 1, led by Vensana Capital, to fund its TriNova transcatheter tricuspid valve replacement through a pivotal trial and regulatory submissions.</p>
+    <p><strong>Context &amp; Impact:</strong> Investors are still writing big checks for structural heart. The notable choice is the comparator: TriNova will be tested directly against Edwards’ Evoque, approved in 2024, rather than against medication alone. Winning that comparison would be a strong selling point, and a miss would be very public.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> The U.S. pivotal trial (520 patients with severe or worse tricuspid regurgitation) received IDE approval in April and began enrolling in July; ClinicalTrials.gov lists primary completion around mid-2029, per MedTech Dive. A separate 120-patient study aimed at CE marking is further along. TriNova is investigational.</p>
+  </div>
+
+  <div class="section-label">Emerging Trends</div>
+  <div class="trends">
+    <div class="trends-icon">💡</div>
+    <div>
+      <p>Cardiovascular competition is intensifying. Abbott refreshed its appendage occluder, Boston Scientific moved into coronary lithotripsy, Medtronic made renal denervation easier to deliver, and VDyne raised money to go head-to-head with Edwards. Watch how much comparative evidence buyers start to expect as categories get a second and third option.</p>
+      <p>AI and sensing are moving into the workflow itself: on-scanner detection, mammogram triage and camera-based vital signs. The claims differ a lot in maturity, from a narrow 510(k) clearance to retrospective simulations of autonomous reading, so check which is which.</p>
+      <p>The two recalls are the counterweight. A common product used at home and a niche catheter both reached FDA’s most serious level, a reminder that real use conditions and component integrity stay risky long after launch.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Generated automatically. Last updated: Dec 3, 2026.
+  <div class="archive-links">Past editions: <a href="archive/2026-12-03.html">Dec 3, 2026</a> <a href="archive/2026-11-26.html">Nov 26, 2026</a> <a href="archive/2026-11-12.html">Nov 12, 2026</a> <a href="archive/2026-11-05.html">Nov 5, 2026</a> <a href="archive/2026-10-29.html">Oct 29, 2026</a> <a href="archive/2026-10-22.html">Oct 22, 2026</a> <a href="archive/2026-10-15.html">Oct 15, 2026</a> <a href="archive/2026-10-08.html">Oct 8, 2026</a> <a href="archive/2026-10-01.html">Oct 1, 2026</a> <a href="archive/2026-09-24.html">Sep 24, 2026</a> <a href="archive/2026-09-17.html">Sep 17, 2026</a> <a href="archive/2026-09-11_1.html">Sep 11, 2026</a> <a href="archive/2026-09-04.html">Sep 4, 2026</a> <a href="archive/2026-08-28.html">Aug 28, 2026</a> <a href="archive/2026-08-21.html">Aug 21, 2026</a> <a href="archive/2026-08-14.html">Aug 14, 2026</a> <a href="archive/2026-08-13.html">Aug 13, 2026</a> <a href="archive/2026-07-24.html">Jul 24, 2026</a> <a href="archive/2026-07-17.html">Jul 17, 2026</a> <a href="archive/2026-07-10.html">Jul 10, 2026</a> <a href="archive/2026-07-07.html">Jul 7, 2026</a></div>
+</footer>
+
+</body>
+</html>
