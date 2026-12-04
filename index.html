@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>This Week in Medical Devices — 2026-11-26</title>
+<title>This Week in Medical Devices — 2026-12-03</title>
 <style>
   :root {
     --teal: #0d9488; --teal-dark: #0f766e; --teal-faint: #f0fdfa;
@@ -95,7 +95,7 @@
     </div>
   </div>
   <div class="header-spacer"></div>
-  <span class="header-badge">Week of Nov 26, 2026</span>
+  <span class="header-badge">Week of Dec 3, 2026</span>
 </header>
 <div class="hero">
   <div class="hero-inner">
@@ -103,10 +103,10 @@
     <h1>This Week in Medical Devices</h1>
     <p>The most significant device developments from the past 7 days — new approvals, clinical results, tech launches, regulatory moves, and market news, with the practical 'why it matters' for each.</p>
     <div class="hero-tags">
-      <span class="hero-tag">1 New Product/Approval</span>
-      <span class="hero-tag">1 Tech Innovation</span>
-      <span class="hero-tag">3 Clinical Advances</span>
-      <span class="hero-tag">3 Regulatory Updates</span>
+      <span class="hero-tag">3 New Products/Approvals</span>
+      <span class="hero-tag">2 Tech Innovations</span>
+      <span class="hero-tag">1 Clinical Advance</span>
+      <span class="hero-tag">2 Regulatory Updates</span>
       <span class="hero-tag">1 Market Development</span>
     </div>
   </div>
@@ -115,16 +115,18 @@
 <div class="main">
 
   <div class="class-connect">
-    <div class="class-connect-eyebrow">BE695 Class Connection · Nov 18, 2026</div>
-    <h2>Intro to Intellectual Property and Disclosures</h2>
-    <p class="class-connect-blurb">The Nov 18 guest lecture covered medtech IP: patents and patentability, filing strategy, trade secrets and other protections, inventorship versus ownership, and prior-art searching. Here are two recent disputes that show why it matters.</p>
+    <div class="class-connect-eyebrow">BE695 Class Connection · Dec 2, 2026</div>
+    <h2>User Needs to Design Inputs and Product Design Specifications</h2>
+    <p class="class-connect-blurb">The Dec 2 class covered product design specs and winter break planning: carrying user (clinical) needs into design inputs and then into specifications you can trace and test. Here is what that chain looks like in this week’s news.</p>
     <div class="class-connect-item">
-      <p><strong>MolecuLight wound-imaging case settles</strong> — Good example of ownership and licensing in practice: the asserted patent on fluorescence imaging of wound bacteria (US 10,438,356) is owned by University Health Network, exclusively licensed to MolecuLight, and UHN was added to the case as patent owner. The U.S. International Trade Commission has now ended the investigation against Kent Imaging and Adiuvo on a confidential settlement (Commission vote Nov 19). Source: <a href="https://casrai.org/news/usitc-terminates-section-337-investigation-medical-imaging-devices-2026">CASRAI, Nov 24, 2026</a>.</p>
+      <p><a href="#norbert-contactless-pulse">Norbert’s no-touch pulse monitor</a> — Good example of a testable spec: accuracy against ECG had a numeric acceptance limit (3.0 bpm) and was checked within each skin-tone group, with a result of 1.21 bpm overall.</p>
     </div>
     <div class="class-connect-item">
-      <p><strong>Boston Scientific v. Atraverse (J&amp;J)</strong> — Cautionary example: a 510(k) clearance is not freedom to operate. Atraverse’s Hotwire transseptal device was cleared in 2024; Boston Scientific now alleges it infringes a patent issued Sept 15, 2026, adding to an earlier suit on another patent. These are unproven allegations. Source: <a href="https://www.mddionline.com/medical-device-markets/boston-scientific-takes-j-j-subsidiary-to-court-over-heart-device-patent">MD+DI, Oct 9, 2026</a>.</p>
+      <p><a href="#medtronic-spyral-wrist">Medtronic’s wrist-access catheter</a> — Good example of a changed need flowing into design outputs: reaching the kidney arteries from the wrist is a longer route, and the new catheter specifies a 156 cm length and a nitinol proximal shaft.</p>
     </div>
-    <div class="class-connect-note">No new lecture topic this week (none listed for Nov 23; Thanksgiving recess Nov 25) — still building on the Nov 18 session.</div>
+    <div class="class-connect-item">
+      <p><a href="#medline-bed-class-i">Medline bed recall</a> — Cautionary example for writing design inputs: extension cords, overloading, wet pendants, add-on accessories and a user lying on the pendant are the real-world conditions that requirements and verification need to confront. The public notices don’t say where Medline’s design process fell short.</p>
+    </div>
   </div>
 
   <div class="section-label">This Week at a Glance</div>
@@ -132,127 +134,127 @@
     <div class="glance-card cat-newproducts">
       <div class="glance-cat">New Products/Approvals</div>
       <ul>
-        <li><a href="#minimed-fit-patch-pump">MiniMed gets FDA clearance for a 7-day patch pump</a></li>
+        <li><a href="#abbott-amulet-360">Abbott wins FDA approval for Amulet 360 occluder</a></li>
+        <li><a href="#medtronic-spyral-wrist">Medtronic adds wrist access for renal denervation</a></li>
+        <li><a href="#bsci-seismiq-coronary-ivl">Boston Scientific enters coronary lithotripsy</a></li>
       </ul>
     </div>
     <div class="glance-card cat-tech">
       <div class="glance-cat">Tech Innovations</div>
       <ul>
-        <li><a href="#soft-tissue-robot-race">J&amp;J’s Ottava heads to its first US hospital</a></li>
+        <li><a href="#ge-rsna-2026">GE HealthCare shows 40+ imaging products at RSNA</a></li>
+        <li><a href="#norbert-contactless-pulse">Contactless pulse sensor gets first FDA clearance</a></li>
       </ul>
     </div>
     <div class="glance-card cat-clinical">
       <div class="glance-cat">Clinical Advances</div>
       <ul>
-        <li><a href="#neuralink-pivotal-als-study">Neuralink cleared to start pivotal BCI study in ALS</a></li>
-        <li><a href="#tricares-topaz-tricuspid">Topaz tricuspid valve meets 30-day endpoint</a></li>
-        <li><a href="#anteris-duravr-one-year">DurAVR shows low gradients at one year</a></li>
+        <li><a href="#rsna-breast-ai-reading">RSNA: AI could clear half of normal mammograms</a></li>
       </ul>
     </div>
     <div class="glance-card cat-regulatory">
       <div class="glance-cat">Regulatory Updates</div>
       <ul>
-        <li><a href="#zimmer-autonomous-monogram">Zimmer seeks clearance for autonomous knee robot</a></li>
-        <li><a href="#portex-tracheal-tube-alert">Soft infant tracheal tubes pulled; one death</a></li>
-        <li><a href="#guidewire-coating-alerts">Guidewire coating flaw triggers FDA early alerts</a></li>
+        <li><a href="#medline-bed-class-i">Medline bed recall is now Class I; deaths rise</a></li>
+        <li><a href="#merit-surfacer-recall">Merit pulls Surfacer catheter system over tip separation</a></li>
       </ul>
     </div>
     <div class="glance-card cat-market">
       <div class="glance-cat">Market Developments</div>
       <ul>
-        <li><a href="#surgery-slowdown-medtronic">Surgery slowdown hits medtech; Medtronic holds guidance</a></li>
+        <li><a href="#vdyne-167m">VDyne raises $167M to take on Edwards in tricuspid</a></li>
       </ul>
     </div>
   </div>
 
   <div class="section-label">New Products/Approvals</div>
-  <div id="minimed-fit-patch-pump" class="dev-card cat-newproducts">
-    <h3>MiniMed Fit Cleared, Its First Tubeless Insulin Patch Pump</h3>
+  <div id="abbott-amulet-360" class="dev-card cat-newproducts">
+    <h3>Abbott Wins FDA Approval for Amulet 360, Its Next-Generation Left Atrial Appendage Occluder</h3>
     <div class="cat-pill">New Products/Approvals</div>
-    <p><strong>Core Development:</strong> On Monday, Nov 16, MiniMed announced FDA clearance for MiniMed Fit, its first insulin patch pump (just before this week’s window, but not covered last edition). It holds 300 units, can be worn up to seven days, and is cleared for type 1 and type 2 diabetes from age 7. U.S. rollout is planned in phases from spring 2027.</p>
-    <p><strong>Context &amp; Impact:</strong> Patch pumps have been Insulet’s territory with Omnipod, which has a three-day wear time. Tandem also won clearance for a tubeless option for its Mobi system the same week, so competition just got much tighter. MiniMed separated from Medtronic earlier this year, which makes this an important launch for the new company.</p>
-    <p><strong>Technical &amp; Regulatory:</strong> The FDA clearance is tagged as a 510(k) in MedTech Dive’s coverage. The system works with the Simplera Sync sensor and the Abbott-made Instinct sensor, and a meal-detection algorithm can add insulin when a bolus is missed or underestimated. The CEO names manufacturing as one of the biggest challenges: sterile product at high volume. The article reports no trial data.</p>
+    <p><strong>Core Development:</strong> Abbott announced on Dec 1 that FDA approved Amulet 360, an implant that seals the left atrial appendage to lower stroke risk in people with nonvalvular atrial fibrillation. It updates the Amplatzer Amulet with a dual-seal design, a more adaptable lobe and two rows of anchors.</p>
+    <p><strong>Context &amp; Impact:</strong> This is an option for AFib patients looking for an alternative to long-term blood thinners, in a market led by Boston Scientific’s Watchman. The timing helps Abbott: MD+DI notes that Boston Scientific has cut guidance on weak Watchman sales and J&amp;J sold off its Laminar program. Abbott expects first U.S. procedures in the coming weeks.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> In the VERITAS study (more than 450 patients), Abbott reports complete closure in 96.3% at one year, 98% free of ischemic stroke and other clot complications, and cardiovascular mortality under 2%. These are first-year results from an ongoing company study. The device received a CE Mark earlier in 2026.</p>
+  </div>
+  <div id="medtronic-spyral-wrist" class="dev-card cat-newproducts">
+    <h3>FDA Approves Wrist-Artery Access for Medtronic’s Renal Denervation Procedure</h3>
+    <div class="cat-pill">New Products/Approvals</div> <span class="class-connect-tag">Class connection</span>
+    <p><strong>Core Development:</strong> Medtronic announced on Nov 30 that FDA approved radial (wrist) artery access for its Symplicity blood pressure procedure, using a new Spyral+ catheter. Renal denervation quiets overactive nerves around the kidney arteries in people with uncontrolled hypertension.</p>
+    <p><strong>Context &amp; Impact:</strong> Wrist access is familiar to many interventional cardiologists and is generally linked to fewer access-site bleeding problems than going through the groin. Along with Medicare coverage (since late 2025) and a new Category I CPT code approved in October, it removes another barrier to adoption.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> Spyral+ is 156 cm long with a nitinol proximal shaft. Medtronic cites an 18-point drop in office systolic pressure at six months in its SPYRAL AFFIRM post-approval study; that figure isn’t a head-to-head comparison of wrist and groin access. The original system was approved in November 2023.</p>
+  </div>
+  <div id="bsci-seismiq-coronary-ivl" class="dev-card cat-newproducts">
+    <h3>Boston Scientific Wins FDA Approval for SEISMIQ 4CE Coronary Intravascular Lithotripsy</h3>
+    <div class="cat-pill">New Products/Approvals</div>
+    <p><strong>Core Development:</strong> On Dec 2, Boston Scientific announced FDA approval of the SEISMIQ 4CE catheter, which uses pressure waves to crack heavy calcium in coronary arteries so a stent can expand properly.</p>
+    <p><strong>Context &amp; Impact:</strong> Coronary lithotripsy has been a fast-growing category that Johnson &amp; Johnson’s Shockwave built. A second major player gives cath labs a choice and likely brings price competition. Because it runs on the same console as Boston’s peripheral SEISMIQ system, hospitals that already have that console have an easier on-ramp. U.S. launch is expected in early 2027.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> In the FRACTURE IDE study, 93.3% of patients were free of major adverse cardiac events at 30 days (goal 86.2%) and procedural success was 93.7% (goal 85.8%). Both endpoints were measured against preset performance goals, not a randomized comparator.</p>
   </div>
 
   <div class="section-label">Tech Innovations</div>
-  <div id="soft-tissue-robot-race" class="dev-card cat-tech">
-    <h3>J&amp;J Places Its First Commercial Ottava Robot as Medtronic Widens Hugo’s Reach</h3>
+  <div id="ge-rsna-2026" class="dev-card cat-tech">
+    <h3>At RSNA, GE HealthCare Pushes Photon-Counting CT and On-Device AI</h3>
     <div class="cat-pill">Tech Innovations</div>
-    <p><strong>Core Development:</strong> J&amp;J said on Nov 19 that Memorial Hermann-Texas Medical Center in Houston will be the first hospital to commercially install and use its Ottava surgical robot, under an early access program. Two days earlier (Nov 17), Medtronic announced expanded FDA clearance for Hugo in general surgery.</p>
-    <p><strong>Context &amp; Impact:</strong> Intuitive’s soft-tissue robotics market is getting real competitors. Ottava’s selling point is space: its four arms are built into a standard-sized operating table. Medtronic says Hugo’s newly added procedures, including gallbladder, gastric bypass, hernia, small bowel and appendix surgery, represent about 3.5 million U.S. operations a year. That is the size of the opening, not a forecast of Hugo’s share.</p>
-    <p><strong>Technical &amp; Regulatory:</strong> Ottava received De Novo authorization in July 2026 for 10 upper-abdominal procedures, and the Houston hospital was a trial site. Hugo first got U.S. clearance for urology in late 2025. Neither report gives new outcome data, so adoption will hinge on workflow, cost and surgeon training.</p>
+    <p><strong>Core Development:</strong> At the radiology meeting in Chicago (release Nov 29), GE HealthCare showed more than 40 products, including its Photonova Spectra photon-counting CT (cleared earlier this year), new CT, PET/CT and MRI systems, and AI that detects feeding tubes on X-rays right on the imaging device.</p>
+    <p><strong>Context &amp; Impact:</strong> Photon-counting CT promises sharper images plus material information from a single scan, and it is becoming a key battleground among big imaging vendors. The on-device AI is the more everyday story: software built into the scanner can flag a problem without a separate system or extra step.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> Status varies by product. Photonova Spectra and the SIGNA Bolt 3T MRI are listed as 510(k) cleared, while the Omni 128 cm PET/CT, StarGuide GX SPECT/CT and Revolution Altitude CT are 510(k) pending. The release doesn’t give regulatory status or validation data for the feeding-tube feature. Cost and proof of better patient outcomes are the open questions.</p>
+  </div>
+  <div id="norbert-contactless-pulse" class="dev-card cat-tech">
+    <h3>Norbert Health Clears a Camera-Based, No-Touch Pulse Rate Monitor</h3>
+    <div class="cat-pill">Tech Innovations</div> <span class="class-connect-tag">Class connection</span>
+    <p><strong>Core Development:</strong> Norbert Health announced on Dec 1 its first FDA clearance, for a device that measures pulse rate from a distance using a visible-light camera, a thermal camera and software.</p>
+    <p><strong>Context &amp; Impact:</strong> Vital signs without cuffs or clips could save nursing time and help with patients who don’t tolerate sensors. The company sees it as the sensing core of a healthcare robot. For now it does one thing, pulse rate, in supervised settings.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> 510(k) cleared (K261172) as a prescription adjunct monitor for adults in hospitals and similar settings. In a two-site study of 83 adults against ECG, error (root-mean-square difference) was 1.21 beats per minute, within the 3.0 target in every skin-tone group. The study is small. The robot itself isn’t cleared, and breathing rate and oxygen saturation are still planned.</p>
   </div>
 
   <div class="section-label">Clinical Advances</div>
-  <div id="neuralink-pivotal-als-study" class="dev-card cat-clinical">
-    <h3>Neuralink Says FDA Cleared Its First Pivotal Brain-Implant Study, in ALS</h3>
+  <div id="rsna-breast-ai-reading" class="dev-card cat-clinical">
+    <h3>RSNA Studies Test How Far AI Can Take Over Mammogram Triage</h3>
     <div class="cat-pill">Clinical Advances</div>
-    <p><strong>Core Development:</strong> Neuralink announced on Nov 25 that FDA approved its LINK pivotal study, which will test whether U.S. adults with ALS and severe paralysis can control digital devices by thought. The company calls it the first U.S. pivotal trial of an implantable brain-computer interface (BCI).</p>
-    <p><strong>Context &amp; Impact:</strong> This moves implanted BCIs from early feasibility work toward the evidence needed for marketing authorization. Neuralink says more than 30 people have received implants in earlier studies. Others are close behind: Paradromics put its chip into a first patient in June, and China approved a commercial implant the same month.</p>
-    <p><strong>Technical &amp; Regulatory:</strong> The N1 implant, placed by the R1 surgical robot, remains investigational and is available only under an Investigational Device Exemption. Follow-up runs about 24 months and tracks function, safety and reliability. Enrollment size, sites and detailed endpoints haven’t been disclosed. The first participant had significant implant problems in 2024. This is permission to study, not to sell.</p>
-  </div>
-  <div id="tricares-topaz-tricuspid" class="dev-card cat-clinical">
-    <h3>TRiCares’ Topaz Tricuspid Valve Replacement Meets 30-Day Endpoint in EU Pivotal Study</h3>
-    <div class="cat-pill">Clinical Advances</div>
-    <p><strong>Core Development:</strong> TRiCares reported late-breaking results at PCR London Valves (release Nov 23) from its 77-patient TRICURE EU study of Topaz, a catheter-delivered replacement for leaking tricuspid valves. The primary endpoint, a meaningful reduction in regurgitation to no more than moderate, was met in 98% at 30 days.</p>
-    <p><strong>Context &amp; Impact:</strong> Severe tricuspid regurgitation has long had limited treatment options, especially for patients at higher surgical risk, and it is now a busy device race. TRiCares says its two sizes cover 85–90% of these patients. Mean implant time was 32 minutes.</p>
-    <p><strong>Technical &amp; Regulatory:</strong> Composite major adverse events were 15.6% and the new pacemaker rate 5%. This is a company release on a single-arm study with 30-day results and no control group. TRiCares is seeking a CE mark and expects a European launch in the coming year; a U.S. pivotal trial is enrolling. Not FDA approved.</p>
-  </div>
-  <div id="anteris-duravr-one-year" class="dev-card cat-clinical">
-    <h3>Anteris Reports One-Year DurAVR Results in Patients With Small Aortic Annuli</h3>
-    <div class="cat-pill">Clinical Advances</div>
-    <p><strong>Core Development:</strong> On Nov 22 at PCR London Valves, Anteris presented one-year data on 100 patients pooled from two early studies of DurAVR, a balloon-expandable transcatheter aortic valve. Mean pressure gradient fell from 48.1 to 8.9 mmHg, with no moderate or severe paravalvular leak and no valve-related deaths.</p>
-    <p><strong>Context &amp; Impact:</strong> Small annuli are a hard group because a replacement valve can leave too little opening area. The company reports 1% heart-failure hospitalization, below figures it cites from other trials, but says those cross-trial comparisons need caution. In related news, Abbott announced on Nov 19 a single-arm study of up to 300 patients for its balloon-expandable Encantor valve.</p>
-    <p><strong>Technical &amp; Regulatory:</strong> All-cause mortality was 6%, stroke 3% and new pacemaker 9%. The data are pooled, single-arm and company-reported. DurAVR is investigational. The real test is PARADIGM, a randomized comparison against commercial valves with about 1,000 patients, now enrolling.</p>
+    <p><strong>Core Development:</strong> A Cambridge study highlighted at RSNA (announced by AI vendor Lunit on Nov 30) simulated autonomous reading in 51,399 women: the best algorithm could mark 52.1% of mammograms as negative while still catching 98.8% of screen-detected cancers. Separately, Hologic-supported research on 7,500 exams found the top 20% by AI score held 62% of cancers.</p>
+    <p><strong>Context &amp; Impact:</strong> Radiologist time is the bottleneck in screening. AI that safely sets aside clearly normal exams, or moves suspicious ones to the front of the line, could ease it. The tradeoff is plain: 98.8% means a small share of screen-detected cancers would have been missed by an AI-only negative call.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> Both analyses look backward at old exams, and both come through company releases. Lunit says autonomous mammography reading is investigational and not FDA cleared. Prospective evidence is what’s needed; the large UK EDITH trial, co-led by Cambridge, is one effort to watch.</p>
   </div>
 
   <div class="section-label">Regulatory Updates</div>
-  <div id="zimmer-autonomous-monogram" class="dev-card cat-regulatory">
-    <h3>Zimmer Biomet Files for FDA Clearance of an Autonomous Knee Robot</h3>
-    <div class="cat-pill">Regulatory Updates</div>
-    <p><strong>Core Development:</strong> Zimmer Biomet filed a 510(k) for an autonomous version of its Monogram orthopedic robot, which the CEO discussed at an investor event the week of Nov 16 (reported Nov 20). The current Monogram system is semi-autonomous and used in total knee replacement; the new version is designed to be hands-free and foot-pedal activated.</p>
-    <p><strong>Context &amp; Impact:</strong> FDA noted in its recent discussion paper that no fully autonomous robotic device has been authorized in the U.S., so this filing tests that boundary. Zimmer, which bought Monogram in 2025 for $177 million, now targets a 2027 launch, a year earlier than planned.</p>
-    <p><strong>Technical &amp; Regulatory:</strong> Under review, not cleared. The CEO says no safety events were reported in a clinical trial and expects possible “back and forth” with FDA because the technology is new. The report gives no sample size or endpoints. A key question is how a 510(k) substantial-equivalence argument handles a new level of autonomy.</p>
+  <div id="medline-bed-class-i" class="dev-card cat-regulatory">
+    <h3>FDA Classifies Medline’s Bed Recall as Class I as Reported Deaths Rise to Seven</h3>
+    <div class="cat-pill">Regulatory Updates</div> <span class="class-connect-tag">Class connection</span>
+    <p><strong>Core Development:</strong> On Dec 1, FDA classified Medline’s removal or correction of all its brand-name beds and accessories as Class I, the most serious level. Medline reports seven deaths and 35 serious injuries as of Nov 8 (the FDA notice still shows the earlier count of two and 16). This updates the early alert covered in our Nov 5 edition.</p>
+    <p><strong>Context &amp; Impact:</strong> These are homecare, bariatric and long-term care beds, so many users are frail people far from a biomedical engineering department. Medline is leaving the market for these beds, and families and facilities may keep using them while they wait for repair, replacement or refund.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> Two hazards: fire from overheating electrical parts (for example with overloading, jammed motors, damaged or wet pendants, or extension cords) and entrapment or asphyxiation (for example with accessories, loose rails or lying on the pendant). Interim steps include unplugging beds except when repositioning. Repair or refund may be limited to purchases in the last five years.</p>
   </div>
-  <div id="portex-tracheal-tube-alert" class="dev-card cat-regulatory">
-    <h3>FDA Early Alert: ICU Medical Removes Soft Portex Pediatric Tracheal Tubes; One Death Reported</h3>
+  <div id="merit-surfacer-recall" class="dev-card cat-regulatory">
+    <h3>Merit Medical Removes Its Surfacer Venous Access System in a Most-Serious-Type Recall</h3>
     <div class="cat-pill">Regulatory Updates</div>
-    <p><strong>Core Development:</strong> FDA posted an early alert on Nov 25 for certain Portex uncuffed and Polar Clear tracheal tubes (company letter Nov 20). A resin with variable plasticizer content can make some tubes softer than expected. One death had been reported as of Nov 16.</p>
-    <p><strong>Context &amp; Impact:</strong> In newborns and young infants, a too-soft tube can kink, raise breathing resistance and make intubation difficult or slow, with a risk of inadequate ventilation. It shows how a raw-material property can become a life-threatening use problem.</p>
-    <p><strong>Technical &amp; Regulatory:</strong> Five item numbers are affected, with lot lists on the FDA page. Customers are told to check inventory, stop use, quarantine or destroy affected tubes and report complaints. An early alert flags a potentially high-risk issue and may be updated; the alert does not state a final recall class.</p>
-  </div>
-  <div id="guidewire-coating-alerts" class="dev-card cat-regulatory">
-    <h3>Coating Problem Pulls Vascular Guidewires From Heraeus, Following Arrow Alert</h3>
-    <div class="cat-pill">Regulatory Updates</div>
-    <p><strong>Core Development:</strong> FDA posted an early alert on Nov 20 (updated Nov 25) for certain Heraeus Medevio vascular guidewires. The hydrophilic coating on some lots may swell unevenly in saline, clump and flake off. A related alert on Nov 10 covered Arrow (Teleflex) kits with spring wire guides for the same type of coating problem.</p>
-    <p><strong>Context &amp; Impact:</strong> Loose coating particles in the bloodstream can cause clots or blockages. The affected Heraeus list includes Arrow-marked wires, and FDA linked the two alerts. It’s a clear example of one component issue spreading into other companies’ finished products.</p>
-    <p><strong>Technical &amp; Regulatory:</strong> Heraeus sent customer letters Nov 4–5 and had reported no serious injuries or deaths as of Nov 5. The nickel-titanium wires are for peripheral vessels. Arrow’s removal covers 21 products, including PICC and other catheter kits. Supplier controls, coating process validation and lot traceability are the issues to watch.</p>
+    <p><strong>Core Development:</strong> FDA posted a recall on Dec 2 for Merit’s Surfacer Inside-Out Access Catheter System, used to regain central venous access when veins are blocked. The radiopaque tip of a sheath introducer can separate.</p>
+    <p><strong>Context &amp; Impact:</strong> A loose tip can become a foreign body in a blood vessel, leading to clots, pulmonary embolism or damage during retrieval. It was a niche tool for patients with few access options, and Merit is discontinuing it with no replacement.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> FDA calls this the most serious type of recall. Merit reported two serious injuries and no deaths as of Nov 24. A Nov 25 notice replaces October instructions: stop using all kits, including components previously allowed, quarantine and return them.</p>
   </div>
 
   <div class="section-label">Market Developments</div>
-  <div id="surgery-slowdown-medtronic" class="dev-card cat-market">
-    <h3>Procedure Slowdown Weighs on Medtech Earnings, While Medtronic’s Heart Business Grows</h3>
+  <div id="vdyne-167m" class="dev-card cat-market">
+    <h3>VDyne Raises $167 Million for a Head-to-Head Tricuspid Valve Trial Against Edwards</h3>
     <div class="cat-pill">Market Developments</div>
-    <p><strong>Core Development:</strong> A Nov 25 MedTech Dive roundup says lower surgical volumes hurt device growth at J&amp;J, Boston Scientific, Intuitive and Stryker, with hospitals citing patients delaying care over cost and lost insurance. Edwards and Zimmer Biomet raised sales forecasts. On Nov 24, Medtronic reported $9.36 billion in quarterly revenue, up 6.5% organically.</p>
-    <p><strong>Context &amp; Impact:</strong> Elective procedure volume drives much of device revenue, so a patient-affordability problem quickly becomes a medtech problem. Medtronic kept its full-year outlook, helped by cardiac ablation (up 58%). It has also been dealmaking, announcing a $380 million purchase of carotid and thrombectomy device maker Contego on Nov 16.</p>
-    <p><strong>Technical &amp; Regulatory:</strong> Medtronic’s cardiovascular segment grew 10.4% organically, while neuromodulation declined 2.2% and adjusted operating margin slipped 0.7 points. It completed the MiniMed diabetes separation in October. The Contego deal is still subject to closing conditions.</p>
+    <p><strong>Core Development:</strong> VDyne announced a $167 million round on Dec 1, led by Vensana Capital, to fund its TriNova transcatheter tricuspid valve replacement through a pivotal trial and regulatory submissions.</p>
+    <p><strong>Context &amp; Impact:</strong> Investors are still writing big checks for structural heart. The notable choice is the comparator: TriNova will be tested directly against Edwards’ Evoque, approved in 2024, rather than against medication alone. Winning that comparison would be a strong selling point, and a miss would be very public.</p>
+    <p><strong>Technical &amp; Regulatory:</strong> The U.S. pivotal trial (520 patients with severe or worse tricuspid regurgitation) received IDE approval in April and began enrolling in July; ClinicalTrials.gov lists primary completion around mid-2029, per MedTech Dive. A separate 120-patient study aimed at CE marking is further along. TriNova is investigational.</p>
   </div>
 
   <div class="section-label">Emerging Trends</div>
   <div class="trends">
     <div class="trends-icon">💡</div>
     <div>
-      <p>Robotics is where the competition and the regulatory questions are meeting. J&amp;J is placing its first commercial Ottava, Medtronic is widening Hugo into general surgery, and Zimmer is asking FDA to clear a knee robot that works autonomously. Watch what evidence and human-oversight expectations FDA attaches to that last one.</p>
-      <p>Structural heart and neurotechnology showed progress that is still early. The Topaz and DurAVR numbers are encouraging but single-arm and company-reported, and Neuralink has permission to run a pivotal study, not a product. Meanwhile the tracheal tube and guidewire alerts are a reminder that material and coating controls at suppliers carry direct patient risk.</p>
-      <p>Commercially, softer procedure volumes are the headwind to follow, even as new categories such as tubeless insulin delivery get more crowded. Thanksgiving made for a shorter week, and some events here (including the MiniMed and Hugo clearances) date from just before the seven-day window, since they weren’t in the last edition.</p>
+      <p>Cardiovascular competition is intensifying. Abbott refreshed its appendage occluder, Boston Scientific moved into coronary lithotripsy, Medtronic made renal denervation easier to deliver, and VDyne raised money to go head-to-head with Edwards. Watch how much comparative evidence buyers start to expect as categories get a second and third option.</p>
+      <p>AI and sensing are moving into the workflow itself: on-scanner detection, mammogram triage and camera-based vital signs. The claims differ a lot in maturity, from a narrow 510(k) clearance to retrospective simulations of autonomous reading, so check which is which.</p>
+      <p>The two recalls are the counterweight. A common product used at home and a niche catheter both reached FDA’s most serious level, a reminder that real use conditions and component integrity stay risky long after launch.</p>
     </div>
   </div>
 
 </div>
 
 <footer>
-  Generated automatically. Last updated: Nov 26, 2026.
-  <div class="archive-links">Past editions: <a href="archive/2026-11-26.html">Nov 26, 2026</a> <a href="archive/2026-11-12.html">Nov 12, 2026</a> <a href="archive/2026-11-05.html">Nov 5, 2026</a> <a href="archive/2026-10-29.html">Oct 29, 2026</a> <a href="archive/2026-10-22.html">Oct 22, 2026</a> <a href="archive/2026-10-15.html">Oct 15, 2026</a> <a href="archive/2026-10-08.html">Oct 8, 2026</a> <a href="archive/2026-10-01.html">Oct 1, 2026</a> <a href="archive/2026-09-24.html">Sep 24, 2026</a> <a href="archive/2026-09-17.html">Sep 17, 2026</a> <a href="archive/2026-09-11_1.html">Sep 11, 2026</a> <a href="archive/2026-09-04.html">Sep 4, 2026</a> <a href="archive/2026-08-28.html">Aug 28, 2026</a> <a href="archive/2026-08-21.html">Aug 21, 2026</a> <a href="archive/2026-08-14.html">Aug 14, 2026</a> <a href="archive/2026-08-13.html">Aug 13, 2026</a> <a href="archive/2026-07-24.html">Jul 24, 2026</a> <a href="archive/2026-07-17.html">Jul 17, 2026</a> <a href="archive/2026-07-10.html">Jul 10, 2026</a> <a href="archive/2026-07-07.html">Jul 7, 2026</a></div>
+  Generated automatically. Last updated: Dec 3, 2026.
+  <div class="archive-links">Past editions: <a href="archive/2026-12-03.html">Dec 3, 2026</a> <a href="archive/2026-11-26.html">Nov 26, 2026</a> <a href="archive/2026-11-12.html">Nov 12, 2026</a> <a href="archive/2026-11-05.html">Nov 5, 2026</a> <a href="archive/2026-10-29.html">Oct 29, 2026</a> <a href="archive/2026-10-22.html">Oct 22, 2026</a> <a href="archive/2026-10-15.html">Oct 15, 2026</a> <a href="archive/2026-10-08.html">Oct 8, 2026</a> <a href="archive/2026-10-01.html">Oct 1, 2026</a> <a href="archive/2026-09-24.html">Sep 24, 2026</a> <a href="archive/2026-09-17.html">Sep 17, 2026</a> <a href="archive/2026-09-11_1.html">Sep 11, 2026</a> <a href="archive/2026-09-04.html">Sep 4, 2026</a> <a href="archive/2026-08-28.html">Aug 28, 2026</a> <a href="archive/2026-08-21.html">Aug 21, 2026</a> <a href="archive/2026-08-14.html">Aug 14, 2026</a> <a href="archive/2026-08-13.html">Aug 13, 2026</a> <a href="archive/2026-07-24.html">Jul 24, 2026</a> <a href="archive/2026-07-17.html">Jul 17, 2026</a> <a href="archive/2026-07-10.html">Jul 10, 2026</a> <a href="archive/2026-07-07.html">Jul 7, 2026</a></div>
 </footer>
 
 </body>
